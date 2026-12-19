@@ -5,7 +5,7 @@
 class FusionCliDahai < Formula
   desc "One CLI, Control All Fusion-MLX Local AI Ecosystem"
   homepage "https://github.com/dahai80/fusion-cli"
-  version "0.5.3"
+  version "0.5.4"
   license "Apache-2.0"
   # Binary-only distribution: bottles are disabled on purpose; the formula
   # installs the prebuilt release tarball (same artifact as install.sh).
@@ -13,14 +13,14 @@ class FusionCliDahai < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/dahai80/fusion-cli/releases/download/v#{version}/fusion-darwin-arm64.tar.gz"
-      sha256 "96b793847a94b3f0be62f9b6cdadbdf6867eb2f8e9d365ef89e7f8d60a2324e9"
+      sha256 "98933346c42e97f3f316f04e854c0414369ea9ef12fb3752b4b8a691b815ff85"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/dahai80/fusion-cli/releases/download/v#{version}/fusion-linux-x86_64.tar.gz"
-      sha256 "88676ee13c5b64c74b4c64288d2bd785cb97c68c6e06dd36cfc705ac858ba7e9"
+      sha256 "aeb60f88fb509b103225b0c6085a51339af70e70ce709aa7c064d6638a030ee2"
     end
   end
 
